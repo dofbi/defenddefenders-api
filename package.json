@@ -1,0 +1,11 @@
+{
+  "name": "defenddefenders-api",
+  "version": "1.0.0",
+  "description": "Static WordPress data API for DefendDefenders",
+  "type": "module",
+  "scripts": {
+    "extract": "node extract.js",
+    "download-media": "node download-media.js"
+  },
+  "license": "ISC"
+}
